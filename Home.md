@@ -1,1 +1,1 @@
-Welcome to the notifyjs wiki!
+Click on "Documentation" on the right --->
