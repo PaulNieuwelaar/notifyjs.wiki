@@ -16,7 +16,7 @@
 ## Notify.add
 Use this method to add or update a notification in the custom notification bar on a form or view. If the unique ID matches an existing notification, that notification will be updated, otherwise a new notification will slide down nicely from the top.
 ```javascript
-Notify.add(message, level, uniqueId, buttons, durationSeconds);
+Notify.add(message, level, uniqueId, buttons, durationSeconds, bgColor, textColor);
 ```
 ### Parameters
 **message**
@@ -61,6 +61,18 @@ Notify.add(message, level, uniqueId, buttons, durationSeconds);
 * Note: duration should always be specified when displaying notifications on views. While it's not required, if the view notifications are not dismissed automatically, they may remain visible while navigating between views/forms. E.g. it's fine to display a loading notification with no duration, as long as it's removed once processing is complete.
 ```javascript
 5
+```
+
+**bgColor**
+* **Type: String**. Optionally, specify the hex code color for the notification background. Defaults to Classic CRM yellow: "#FFF19D".
+```javascript
+"#FFF19D"
+```
+
+**textColor**
+* **Type: String**. Optionally, specify the hex code color for the notification text, button outlines, link colors, X color, etc. Defaults to Grey: "#444444".
+```javascript
+"#444444"
 ```
 
 ## Notify.remove
